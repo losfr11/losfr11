@@ -1,0 +1,8 @@
+{
+  "name": "ZeroDrop",
+  "description": "كتالوج مباشر لألعاب الكمبيوتر الشخصي المتوفرة حاليًا بخصم 100% عبر منصات Steam وEpic Games وGOG وUbisoft وitch.io وHumble. Microsoft Store",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
